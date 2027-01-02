@@ -1,0 +1,22 @@
+{
+ "name": "도단 시험판",
+ "short_name": "도단 시험판",
+ "lang": "ko",
+ "start_url": "/dodandodan-demo/duo/",
+ "scope": "/dodandodan-demo/duo/",
+ "display": "standalone",
+ "background_color": "#FFFDF8",
+ "theme_color": "#FFFDF8",
+ "icons": [
+  {
+   "src": "/dodandodan-demo/duo/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/dodandodan-demo/duo/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
